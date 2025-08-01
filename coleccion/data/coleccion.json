@@ -1,0 +1,18 @@
+[
+    {
+        "id": "c51b1335-5e45-45c0-95d1-2c112269aaf9",
+        "tipo": "Libro",
+        "titulo": "",
+        "autor": "",
+        "genero": "",
+        "valoracion": null
+    },
+    {
+        "id": "4fccb548-fa28-46f7-8e76-8cc3bbfd8bdb",
+        "tipo": "Libro",
+        "titulo": "gh",
+        "autor": "jk",
+        "genero": "kl",
+        "valoracion": "202"
+    }
+]
